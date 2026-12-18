@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Kunika Pagaria
 
-<!--
-**kunikapagaria-lab/kunikapagaria-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer and product designer building AI-powered, real-time web products end to end.
 
-Here are some ideas to get you started:
+**Stack:** React · TypeScript · Next.js · Node.js/Express · MongoDB · PostgreSQL/Supabase · Tailwind CSS · Socket.IO · WebRTC · Figma
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+- Dance Match — multiplayer dance game, MediaPipe pose estimation + WebRTC rooms — https://dance-match-two.vercel.app
+- Wardrobe AI — vision-LLM wardrobe stylist with virtual try-on — https://wardrobeiq.vercel.app
+- Move Tribe — social fitness challenges, streaks & live leaderboards — https://move-together-challenge.vercel.app
+- AutoTrack — client ANPR vehicle entry/exit system
+
+Portfolio: https://kunika-portfolio.vercel.app · LinkedIn: https://www.linkedin.com/in/kunika-pagaria/
